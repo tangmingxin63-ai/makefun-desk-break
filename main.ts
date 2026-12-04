@@ -1,0 +1,5 @@
+import { writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const output = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+writeFileSync(join(output, 'entry.txt'), "Seven desk breaks. Move gently, breathe freely, and stop any motion that hurts. Stay seated when you need to.\n1 · Eyes (1 min): Look across the room for 20 sec, then blink slowly five times. Repeat.\n2 · Shoulders (2 min): Sit tall with arms loose. Roll shoulders up, back and down five times. Rest, then repeat.\n3 · Posture (2 min): Plant both feet, soften your jaw, bring your head over your shoulders. Hold lightly for five easy breaths. Relax and repeat.\n4 · Hands (2 min): Open and close your hands ten times. Make five slow wrist circles each way.\n5 · Legs (3 min): Walk at an easy pace indoors. Seated option: lift alternating heels 20 times, rest, repeat.\n6 · Breathing (2 min): Drop your shoulders. Take easy breaths in for three counts and out for four, without holding. Return to normal if dizzy.\n7 · Reset (4 min): Look far for 20 sec, walk for 2 min, do five shoulder rolls, then sit with feet flat for five easy breaths.", 'utf8');
